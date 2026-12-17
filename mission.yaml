@@ -492,7 +492,6 @@ Tour 225.0 - S-3B et Pedro gérés par le menu CARRIER OPS"
     # tous les terrains de la mission).
     airbase_logistics_radius: 1100
   CSAR: true
-  AIEN: true
   SKYNET:
     enabled: true
     include_red_in_radio: false
