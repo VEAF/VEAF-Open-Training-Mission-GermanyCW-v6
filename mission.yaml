@@ -50,55 +50,67 @@ modules:
     assets:
       - sort: 1
         name: Texaco 1
+        coalition: BLUE
         description: Texaco 1 (KC-135, perche) - nord
         information: "TACAN 51Y\nU271.0 - FL220"
       - sort: 2
         name: Arco 1
+        coalition: BLUE
         description: Arco 1 (KC-135MPRS, panier) - nord
         information: "TACAN 52Y\nU272.0 - FL180"
       - sort: 3
         name: Texaco 2
+        coalition: BLUE
         description: Texaco 2 (KC-135, perche) - sud
         information: "TACAN 53Y\nU273.0 - FL240"
       - sort: 4
         name: Arco 2
+        coalition: BLUE
         description: Arco 2 (KC-135MPRS, panier) - sud
         information: "TACAN 54Y\nU274.0 - FL160"
       - sort: 5
         name: Shell 1
+        coalition: BLUE
         description: Shell 1 (KC-135, perche) - arrière, Ramstein
         information: "TACAN 55Y\nU275.0 - FL200"
       - sort: 6
         name: Overlord 1
+        coalition: BLUE
         description: Overlord 1 (E-3A) - nord
         information: U265.0 - FL300
       - sort: 7
         name: Magic 1
+        coalition: BLUE
         description: Magic 1 (E-3A) - sud
         information: U266.0 - FL310
       - sort: 8
         name: Tanker Rouge
+        coalition: RED
         description: Tanker Rouge (Il-78M)
         information: U261.0 - FL200
       - sort: 9
         name: AWACS Rouge
+        coalition: RED
         description: AWACS Rouge (A-50)
         information: U260.0 - FL300
       - sort: 10
         name: CSG-74 Stennis
+        coalition: BLUE
         description: CVN-74 Stennis (porte-avions) - mer du Nord
         information: "TACAN 10X STS - ICLS 10 - Link 4 225.0
 Tour 225.0 - S-3B et Pedro gérés par le menu CARRIER OPS"
       - sort: 11
         name: Reaper 1
+        coalition: BLUE
         description: Reaper 1 (drone laser) - Baumholder
         information: "Laser 1688 - FM 36.0
-3 000 m sol au-dessus de la zone ; au niveau difficile, l'AAA peut l'abattre : le relancer ici"
+3 000 m sol au-dessus de la zone ; au niveau difficile, la défense peut l'abattre : le relancer ici"
         jtac: 1688
         freq: "36.0"
         mod: FM
       - sort: 12
         name: Reaper 2
+        coalition: BLUE
         description: Reaper 2 (drone laser) - Wahner Heide
         information: "Laser 1687 - FM 37.0
 3 000 m sol au-dessus de la zone ; au niveau difficile, l'AAA peut l'abattre : le relancer ici"
@@ -107,10 +119,12 @@ Tour 225.0 - S-3B et Pedro gérés par le menu CARRIER OPS"
         mod: FM
       - sort: 14
         name: Darkstar 1
+        coalition: BLUE
         description: Darkstar 1 (E-3A) - arène, bleu
         information: U280.0 - FL300
       - sort: 15
         name: AWACS Arène Rouge
+        coalition: RED
         description: AWACS Arène Rouge (A-50) - arène, rouge
         information: U281.0 - FL300
   # ── Combat ──
@@ -121,8 +135,6 @@ Tour 225.0 - S-3B et Pedro gérés par le menu CARRIER OPS"
   COMBATMISSION: true       # missions CAP à la demande (cap_missions:)
   COMBATZONE:
     enabled: true
-    combat_zone_settings:
-      radio_menu_name: "Zones de combat"
     combat_zones:
       - type: zone
         zone_name: combatZone_Baumholder_Easy
@@ -133,14 +145,14 @@ Tour 225.0 - S-3B et Pedro gérés par le menu CARRIER OPS"
       - type: zone
         zone_name: combatZone_Baumholder_Medium
         friendly_name: Baumholder - moyen
-        briefing: "Entraînement cibles pour hélicoptères à Baumholder (BULLSEYE 233/180), niveau moyen. Ajoute de l'AAA légère (ZU-23 ou Shilka, tirée au sort à chaque activation), en plus du niveau facile. Ravitailleur le plus proche : Shell 1 (TACAN 55Y, 275.0) à 16 nm. Un seul niveau de cette famille à la fois."
+        briefing: "Entraînement cibles pour hélicoptères à Baumholder (BULLSEYE 233/180), niveau moyen. Ajoute de l'AAA légère (ZU-23 ou Shilka, tirée au sort à chaque activation) et une défense courte portée à guidage infrarouge (un SA-13 et une équipe de missiles portatifs SA-18), en plus du niveau facile. Ravitailleur le plus proche : Shell 1 (TACAN 55Y, 275.0) à 16 nm. Un seul niveau de cette famille à la fois."
         radio_group_name: Entraînement hélicoptères
         training: true
         includes: [combatZone_Baumholder_Easy]
       - type: zone
         zone_name: combatZone_Baumholder_Hard
         friendly_name: Baumholder - difficile
-        briefing: 'Entraînement cibles pour hélicoptères à Baumholder (BULLSEYE 233/180), niveau difficile. Ajoute une défense courte portée (batterie VEAF de niveau 3 : missiles IR et AAA) et des MANPADS, en plus du niveau moyen. Ravitailleur le plus proche : Shell 1 (TACAN 55Y, 275.0) à 16 nm. Un seul niveau de cette famille à la fois.'
+        briefing: 'Entraînement cibles pour hélicoptères à Baumholder (BULLSEYE 233/180), niveau difficile. Ajoute une défense courte portée à guidage radar, en plus du niveau moyen : deux lanceurs tirés au sort entre SA-19 Tunguska et SA-8 Osa, au-delà des cibles. Approchez au ras du relief. Ravitailleur le plus proche : Shell 1 (TACAN 55Y, 275.0) à 16 nm. Un seul niveau de cette famille à la fois.'
         radio_group_name: Entraînement hélicoptères
         training: true
         includes: [combatZone_Baumholder_Medium]
@@ -501,7 +513,7 @@ Tour 225.0 - S-3B et Pedro gérés par le menu CARRIER OPS"
 
 # Logs supplémentaires des zones de combat (branche VMCT feature/combatzone-diagnostics).
 module_settings:
-  veaf.Diagnostics: true
+  veaf.Diagnostics: false
 
 pipeline:
   weather: false                # pas de variantes météo : le serveur VEAF fixe météo et heure (David, 12/10/2026)
