@@ -489,3 +489,12 @@ Mission de test (game master, pont dcs-bridge), mesures par le pont et `dcs.log`
 - **Mesure du menu radio** (lot VMCT `FEAT-RADIO-MENU-WATCH`, ticket 03) : `modules.RADIO.menu_stats` se pose pour le build seulement, jamais committée.
   Au démarrage, 208 entrées (169 pour tous, 39 par coalition) ; 346 une fois un A-10C II pris en slot dynamique (138 pour son groupe), aucun id parqué.
   Le `.miz` instrumenté est gardé hors dépôt dans `.veaf-backups/instrumente-menu-stats-20261010/`.
+
+## 19. Alignement sur les autres Open Training, 01/01/2027
+
+- **Menu radio** : `radio_menu_name` retiré. Ce libellé faisait perdre son rang au menu des zones de combat, qui passait en deuxième page.
+- **Menu ASSETS** : chaque entrée porte sa coalition ; un camp ne voit plus les appareils de l'autre.
+- **Baumholder** : le niveau moyen reçoit la défense infrarouge (SA-13 et SA-18), le difficile deux lanceurs à guidage radar tirés au sort parmi trois (SA-19, SA-8, SA-19).
+  Ils sont du côté opposé au FARP Baumholder, qui reste hors de portée avec plus de 1 km de marge ; le cercle du niveau difficile passe de 3 à 4 km.
+- **CTLD** : catalogue 2.8.0, capacités des appareils et modèles de caisses aux valeurs par défaut actuelles, comme les autres missions.
+- **Journaux** : `veaf.Diagnostics` coupé.

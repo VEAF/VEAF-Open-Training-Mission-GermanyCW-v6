@@ -89,8 +89,8 @@ Côté ouest, loin du front. Trois niveaux par famille, chacun comprenant ceux d
 `N49°38.624' E007°23.572'` · bullseye `233/180` · rayon 1.6 nm · menu F10 « Entraînement hélicoptères »
 
 - **Facile** — Véhicules inertes (blindés et camions), qui ne tirent pas : trois des cinq, tirés au sort à chaque activation, aucune défense.
-- **Moyen** — Ajoute de l'AAA légère (ZU-23 ou Shilka, tirée au sort à chaque activation), en plus du niveau facile.
-- **Difficile** — Ajoute une défense courte portée (batterie VEAF de niveau 3 : missiles IR et AAA) et des MANPADS, en plus du niveau moyen.
+- **Moyen** — Ajoute de l'AAA légère (ZU-23 ou Shilka, tirée au sort à chaque activation) et une défense courte portée à guidage infrarouge (un SA-13 et une équipe de missiles portatifs SA-18), en plus du niveau facile.
+- **Difficile** — Ajoute une défense courte portée à guidage radar, en plus du niveau moyen : deux lanceurs tirés au sort entre SA-19 Tunguska et SA-8 Osa, au-delà des cibles. Approchez au ras du relief.
 
 ### Attaque — Wahner Heide
 
